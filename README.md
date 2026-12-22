@@ -27,6 +27,7 @@
 ## 如何运行
 
 需要 gcc（支持 OpenMP）和 make；画图需要 python3 + matplotlib。
+在自己的 Windows 电脑上跑，见 [Windows 快速开始](docs/windows-quickstart.md)（WSL2 安装到动手改实验）。
 
 ```bash
 cd experiments/01-matmul
