@@ -1,0 +1,8 @@
+./matmul 1024 3
+N=1024, reps=3, OpenMP 线程数=4
+version              time_s     GFLOPS    speedup    max_rel_err
+naive_ijk            8.7827       0.24      1.00x      0.000e+00
+ikj                  0.1801      11.93     48.78x      6.816e-11
+tiling               0.1809      11.87     48.56x      6.816e-11
+openmp_ikj           0.0547      39.27    160.62x      6.816e-11
+openmp_tiling        0.1974      10.88     44.50x      6.816e-11

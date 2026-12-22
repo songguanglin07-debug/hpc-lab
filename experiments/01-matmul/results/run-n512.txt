@@ -1,0 +1,7 @@
+N=512, reps=5, OpenMP 线程数=4
+version              time_s     GFLOPS    speedup    max_rel_err
+naive_ijk            1.3874       0.19      1.00x      0.000e+00
+ikj                  0.0216      12.42     64.19x      2.238e-10
+tiling               0.0246      10.90     56.35x      2.238e-10
+openmp_ikj           0.0169      15.88     82.06x      2.238e-10
+openmp_tiling        0.0140      19.18     99.11x      2.238e-10
