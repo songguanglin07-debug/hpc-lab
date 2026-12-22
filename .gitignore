@@ -1,5 +1,9 @@
 # 编译产物
 matmul
+practice01_vector
+practice02_matmul
+practice03_spmv
+*.exe
 *.o
 *.out
 

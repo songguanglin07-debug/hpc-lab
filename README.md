@@ -9,10 +9,17 @@
 | # | 实验 | 主题 | 状态 |
 |---|------|------|------|
 | 01 | [矩阵乘法优化阶梯](experiments/01-matmul/) | 缓存友好访问、循环重排、分块、OpenMP 并行 | ✅ 已完成 |
+| P1 | [Practice 01：向量加法与点积](experiments/practice01-vector/) | 内存带宽瓶颈、Roofline、线程数与过订阅 | ✅ 已完成（我的电脑实测） |
+| P2 | [Practice 02：矩阵乘法](experiments/practice02-matmul/) | 循环重排、分块、OpenMP 并行，约 214 GFLOPS | ✅ 已完成（我的电脑实测） |
+| P3 | [Practice 03：稀疏矩阵 SpMV](experiments/practice03-spmv/) | CSR 格式、static vs dynamic 调度、负载均衡 | ✅ 已完成（我的电脑实测） |
 | 02 | OpenMP 并行模式 | 归约、临界区、负载均衡、假共享 | 📝 计划中 |
 | 03 | MPI 点对点与集合通信 | 进程间通信、延迟与带宽 | 📝 计划中 |
 | 04 | CUDA 入门 | GPU 线程模型、合并访存、共享内存 | 📝 计划中 |
 | 05 | 性能分析工具 | perf、Roofline 实测、火焰图 | 📝 计划中 |
+
+其中 Practice 01–03 是我在自己电脑（16 核 32 线程 Windows）上亲手完成的练习，
+代码原样收录，各实验 README 中的数据为我的机器实测；
+实验 01 是在云端虚拟机上做的对照实验。
 
 ## 实验 01 结论速览
 
